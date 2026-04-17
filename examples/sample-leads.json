@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-04-17T08:00:00.000Z",
+  "sourceCount": {
+    "sample": 2,
+    "merged": 2
+  },
+  "leads": [
+    {
+      "id": "sample-ai-workflow-ops",
+      "sourceSite": "vercel.com",
+      "sourceLabel": "Vercel Careers / Greenhouse",
+      "sourceKind": "official",
+      "originStatus": "official-ats",
+      "verifiedOrigin": true,
+      "isOfficialApply": true,
+      "listingUrl": "https://job-boards.greenhouse.io/vercel/jobs/1234567",
+      "externalUrl": "https://job-boards.greenhouse.io/vercel/jobs/1234567",
+      "title": "AI Workflow Operations Specialist",
+      "company": "Nimbus Labs",
+      "postedAt": "2026-04-16T00:00:00.000Z",
+      "postedText": "2026-04-16",
+      "summary": "Build and maintain AI workflow QA, structured prompt evaluation, and lightweight automation tooling for a remote product team.",
+      "labels": [
+        "remote",
+        "automation",
+        "workflow",
+        "ai"
+      ],
+      "score": 82,
+      "scoreReasons": [
+        "project-fit:2",
+        "tech-fit:4",
+        "priority:5",
+        "source:vercel.com",
+        "origin:official-ats"
+      ],
+      "recommendedAction": "pitch-scoped-delivery",
+      "offerId": "automation",
+      "offerLabel": "自动化、AI 工具或小型开发交付",
+      "offerTimeframe": "3-5 天",
+      "offerDeliverable": "一个固定范围的自动化流程、数据链路或 AI 辅助工具"
+    },
+    {
+      "id": "sample-content-ops-contract",
+      "sourceSite": "remote.co",
+      "sourceLabel": "Remote.co",
+      "sourceKind": "aggregator",
+      "originStatus": "official-source",
+      "verifiedOrigin": true,
+      "isOfficialApply": false,
+      "listingUrl": "https://remote.co/job/example-content-ops",
+      "externalUrl": "https://example-company.com/jobs/content-ops-contract",
+      "title": "Content Operations Contractor",
+      "company": "Northlight Studio",
+      "postedAt": "2026-04-15T00:00:00.000Z",
+      "postedText": "2026-04-15",
+      "summary": "Own weekly content operations, lightweight landing page updates, and campaign QA for a distributed creative team.",
+      "labels": [
+        "contract",
+        "content",
+        "landing page"
+      ],
+      "score": 67,
+      "scoreReasons": [
+        "project-fit:2",
+        "priority:4",
+        "source:remote.co",
+        "origin:official-source"
+      ],
+      "recommendedAction": "direct-outreach",
+      "offerId": "landing-page",
+      "offerLabel": "小型官网或落地页",
+      "offerTimeframe": "2-3 天",
+      "offerDeliverable": "一个可用的落地页或轻量网站，带联系或表单入口"
+    }
+  ]
+}
+

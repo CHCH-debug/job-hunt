@@ -1,0 +1,14 @@
+node_modules/
+config/profile.json
+data/
+outreach/
+tracker/
+packs/
+exports/
+resume/output/
+resume/tailored/
+*.docx
+*.pdf
+__pycache__/
+*.pyc
+

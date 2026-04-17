@@ -1,0 +1,93 @@
+{
+  "name": "Alex Lin",
+  "location": "Guangzhou",
+  "contact": {
+    "phone": "+86 13900000000",
+    "email": "alex.lin@example.com"
+  },
+  "education": {
+    "school": "Example University of Finance and Analytics",
+    "major": "Applied Statistics",
+    "degree": "Bachelor",
+    "start": "2021",
+    "end": "2025",
+    "highlights": [
+      "Statistics",
+      "Econometrics",
+      "Python programming",
+      "Data analysis",
+      "Consumer behavior"
+    ],
+    "english": "CET-4 equivalent"
+  },
+  "experience": [
+    {
+      "company": "South Delta Manufacturing Co.",
+      "role": "Operations Assistant Engineer",
+      "start": "2025-07",
+      "end": "2026-01",
+      "highlights": [
+        "跟进流程节点、审批和数据录入，保持系统记录与现场状态一致。",
+        "维护资源清单和费率表，并与 HR、IT、业务团队协同更新。",
+        "推动两个系统的数据打通，让重复录入改为自动导出，效率提升 30%。"
+      ]
+    },
+    {
+      "company": "Harbor Export Studio",
+      "role": "Growth and Outreach Specialist",
+      "start": "2024-11",
+      "end": "2025-03",
+      "highlights": [
+        "搭建 B2B 商品展示与询盘流程，完成页面内容和素材优化。",
+        "通过关键词调整推动询盘量提升 40%。",
+        "主导社媒冷启动并结合 CRM 做客户分层。"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Consumer Insights Modeling",
+      "role": "Data analysis lead",
+      "start": "2022-12",
+      "end": "2023-09",
+      "highlights": [
+        "组织访谈与问卷，收集并清洗 500+ 样本数据。",
+        "使用 Python 做模型分析并输出用户分层规则。"
+      ]
+    },
+    {
+      "name": "Local Job Hunt Automation Toolkit",
+      "role": "Workflow design and scripting",
+      "start": "2026-04",
+      "end": "2026-04",
+      "highlights": [
+        "自动抓取公开岗位、去重、评分并生成跟进清单。",
+        "输出 outreach 草稿、tracker 和 application pack。"
+      ]
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Python",
+      "Node.js",
+      "Data analysis",
+      "Excel",
+      "Workflow automation",
+      "AI tools"
+    ],
+    "commercial": [
+      "Outreach",
+      "Lead qualification",
+      "Process coordination",
+      "Cross-team collaboration"
+    ]
+  },
+  "goals": {
+    "primary": "Prioritize remote, scoped, and result-oriented work.",
+    "constraints": [
+      "Prefer remote or project-based work",
+      "Avoid heavy commute-bound roles",
+      "Lean toward AI automation and workflow delivery"
+    ]
+  }
+}

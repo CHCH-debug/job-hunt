@@ -1,0 +1,20 @@
+{
+  "name": "job-hunt-toolkit",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Local-first job lead collection, scoring, outreach drafting, tracker sync, and tailored resume generation.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch": "node ./scripts/fetch-leads.mjs",
+    "outreach": "node ./scripts/generate-outreach.mjs",
+    "tracker": "node ./scripts/sync-tracker.mjs",
+    "shortlist": "node ./scripts/generate-daily-shortlist.mjs",
+    "packs": "node ./scripts/generate-application-packs.mjs",
+    "resume": "node ./scripts/generate-tailored-resumes.mjs",
+    "render-resume": "python ./resume/render_resumes.py"
+  }
+}
+

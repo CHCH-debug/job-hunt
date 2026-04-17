@@ -1,0 +1,182 @@
+{
+  "basics": {
+    "name": "Alex Lin",
+    "headline": "AI Automation and Workflow Delivery",
+    "location": "Guangzhou, China",
+    "phone": "+86 13900000000",
+    "email": "alex.lin@example.com"
+  },
+  "summary": "Example resume source for the public repo. The real private version can contain richer project detail, but this sample keeps the same structure without exposing live contact data or private employer history.",
+  "skills": [
+    "Python",
+    "Node.js",
+    "数据抓取 / 自动化",
+    "数据清洗与分析",
+    "Excel / KPI 看板",
+    "流程梳理与报表提效",
+    "CRM 客户分层",
+    "工作流设计 / 交付封装",
+    "跨部门协作推进",
+    "AI 工具应用"
+  ],
+  "experience": [
+    {
+      "company": "South Delta Manufacturing Co.",
+      "role": "Operations Assistant Engineer",
+      "period": "2025.07-2026.03",
+      "bullets": [
+        "跟进流程节点、单据审批和数据录入，确保业务记录与系统状态一致。",
+        "维护资源清单和费率表，并与 HR、IT、业务团队协同完成数据更新。",
+        "推动两个内部系统的数据打通，让重复录入流程改为自动导出，效率提升 30%。",
+        "每月协调 15+ 个跨部门事项，保持交付节奏稳定。"
+      ]
+    },
+    {
+      "company": "Harbor Export Studio",
+      "role": "Growth and Outreach Specialist",
+      "period": "2024.11-2025.03",
+      "bullets": [
+        "从 0 到 1 搭建 B2B 商品展示与询盘流程，完成页面内容和素材优化。",
+        "基于关键词分析优化页面内容，推动单月询盘量提升 40%。",
+        "主导 LinkedIn、Facebook 和 Instagram 的冷启动，形成基础获客节奏。",
+        "结合 CRM 和脚本化数据整理做客户分层，提升线索跟进效率。"
+      ]
+    },
+    {
+      "company": "Urban Ops Analytics Lab",
+      "role": "Data Analyst",
+      "period": "2024.07-2024.10",
+      "bullets": [
+        "负责 20+ 运营点位的数据采集、清洗和分析，并搭建 Excel 看板。",
+        "输出成本优化建议，推动单票成本下降 12%。",
+        "协同现场团队完成设备推广，帮助使用率提升 20%。"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Workflow Gateway",
+      "period": "2026.04",
+      "subtitle": "能力封装 / 统一任务入口",
+      "keywords": [
+        "AIGC",
+        "workflow",
+        "gateway",
+        "automation",
+        "视频",
+        "内容"
+      ],
+      "bullets": [
+        "把多类 AI 能力整理成统一调用入口，减少团队在任务提交和结果回传上的切换成本。",
+        "重新定义任务边界和维护边界，降低复杂工作流接入时的误用风险。",
+        "让脚本、素材分析和结果交付可以沿同一套接口协同。"
+      ]
+    },
+    {
+      "name": "Content Ops Pipeline",
+      "period": "2026.04",
+      "subtitle": "结构化内容生产流程",
+      "keywords": [
+        "内容生产",
+        "研究",
+        "文案",
+        "模板",
+        "交付",
+        "workflow"
+      ],
+      "bullets": [
+        "把内容生产拆成研究、结构化输入、文案生成、样式确认和交付几个阶段。",
+        "统一 topic packet、research bundle 和交付包的输入输出结构，减少返工。",
+        "为高风险动作保留人工确认，兼顾提效和边界控制。"
+      ]
+    },
+    {
+      "name": "Consumer Insights Modeling",
+      "period": "2022.12-2023.09",
+      "subtitle": "数据分析主导 / 校赛项目",
+      "keywords": [
+        "用户研究",
+        "调研",
+        "Python",
+        "建模",
+        "分析"
+      ],
+      "bullets": [
+        "围绕消费行为主题做访谈与问卷，收集并清洗 500+ 样本。",
+        "使用 Python 实现模型分析并输出人群分层规则。",
+        "把研究结果转成更可执行的运营洞察。"
+      ]
+    },
+    {
+      "name": "Life Like Me",
+      "period": "2026.04",
+      "subtitle": "移动端叙事原型",
+      "keywords": [
+        "产品原型",
+        "移动端",
+        "交互",
+        "叙事",
+        "体验"
+      ],
+      "bullets": [
+        "围绕微行动和情绪反馈设计移动端交互原型，梳理页面结构和行动引导。",
+        "把输入、反馈和建议串成可演示流程，用于快速验证主题包装和体验节奏。"
+      ]
+    },
+    {
+      "name": "Local Job Hunt Automation Toolkit",
+      "period": "2026.04",
+      "subtitle": "公开岗位抓取 / tracker / pack generation",
+      "keywords": [
+        "自动化",
+        "岗位抓取",
+        "简历定制",
+        "工作流",
+        "Node.js",
+        "tracker"
+      ],
+      "bullets": [
+        "设计本地求职流水线，自动抓取公开岗位、去重、评分并生成跟进清单。",
+        "用 Node.js 实现岗位抓取、tracker 同步和投递材料生成脚本。",
+        "把风险标记、下一步动作和沟通材料结构化，减少重复搜索和重复写稿。"
+      ]
+    }
+  ],
+  "candidateProjects": [
+    {
+      "name": "AI Video Editing Skill",
+      "status": "needs_detail",
+      "safeFraming": "AI 辅助视频编辑工作流",
+      "minimumInfoNeeded": [
+        "一句话说明这个项目解决什么问题",
+        "你负责哪一段",
+        "用了哪些工具、模型或脚本",
+        "有哪些截图、代码或演示可以证明"
+      ]
+    },
+    {
+      "name": "Speaking Practice Android App",
+      "status": "needs_detail",
+      "safeFraming": "英语口语练习安卓应用",
+      "minimumInfoNeeded": [
+        "核心功能是什么",
+        "你负责产品、设计或开发里的哪一段",
+        "有哪些代码、截图、APK 或演示"
+      ]
+    }
+  ],
+  "education": {
+    "school": "Example University of Finance and Analytics",
+    "degree": "Bachelor",
+    "major": "Applied Statistics",
+    "period": "2021-2025",
+    "courses": "Statistics, Econometrics, Python Programming, Data Analysis, Consumer Behavior",
+    "english": "CET-4 equivalent"
+  },
+  "notes": {
+    "excludedUntilVerified": [
+      "AI Video Editing Skill",
+      "Speaking Practice Android App"
+    ]
+  }
+}

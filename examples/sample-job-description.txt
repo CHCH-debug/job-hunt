@@ -1,0 +1,12 @@
+We need someone who can own a narrow but important slice of our AI operations stack.
+
+Responsibilities:
+- Maintain prompt and workflow quality checks
+- Turn repeated manual steps into small internal tools
+- Review job-posting and outreach data for quality issues
+- Coordinate across operations, product, and delivery teams
+
+Nice to have:
+- Node.js or Python scripting
+- comfort with spreadsheets, trackers, and process design
+- remote async collaboration
